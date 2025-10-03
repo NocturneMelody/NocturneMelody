@@ -1,4 +1,4 @@
-# Hi, I'm Melo 👋
+# Hi, I'm Melon 👋
 
 - 🌍 Rust & Solana learner
 - 🔐 Passionate about blockchain, security, and high-performance systems  
